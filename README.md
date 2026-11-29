@@ -1,2 +1,3 @@
-# clang_review_from_basic
-C Programming Language Essential Training
+# C Programming Language Essential Training
+
+## You can see all my practices in snapshots folder
