@@ -1,21 +1,24 @@
 #include <stdio.h>
 #include <stdlib.h>
-
-void function_recursive(int num);
+#include "calculate.h"
 
 int main(void)
 {
-	int a = 0;
-	function_recursive(a);
+	double a = 1397.0;
+	double b = 97.0;
+
+	const double result_add = add(a, b);
+	const double result_sub = subtranct(a, b);
+	const double result_mul = multiply(a, b);
+	const double result_div = divide(a, b);
+
+	// ------------------------------------------
+
+	printf("%.2lf + %.2lf = %.2lf\n", a, b, result_add);
+	printf("%.2lf - %.2lf = %.2lf\n", a, b, result_sub);
+	printf("%.2lf * %.2lf = %.2lf\n", a, b, result_mul);
+	printf("%.2lf / %.2lf = %.2lf\n", a, b, result_div);
 
 	puts("\n The End ...\n");
 	return EXIT_SUCCESS;
-}
-
-// recursive function
-void function_recursive(int num)
-{
-	printf("value of num is %d\n", num);
-	if (num < 15)
-		function_recursive(num + 1);
 }
