@@ -7,7 +7,7 @@ int main(void)
 {
 	int a = 0;
 	function_recursive(a);
-	
+
 	puts("\n The End ...\n");
 	return EXIT_SUCCESS;
 }
@@ -15,8 +15,7 @@ int main(void)
 // recursive function
 void function_recursive(int num)
 {
-	if ((num) == 10)
-		return;
-	function_recursive(num + 1);
 	printf("value of num is %d\n", num);
+	if (num < 15)
+		function_recursive(num + 1);
 }
