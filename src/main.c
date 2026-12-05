@@ -1,24 +1,38 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "calculate.h"
+
+long get_user_number(const char *restrict msg);
+void display_min_to_max(long min, const long max);
 
 int main(void)
 {
-	double a = 1397.0;
-	double b = 97.0;
+	long min = get_user_number("enter minimum value");
+	const long max = get_user_number("enter maximum value");
 
-	const double result_add = add(a, b);
-	const double result_sub = subtranct(a, b);
-	const double result_mul = multiply(a, b);
-	const double result_div = divide(a, b);
-
-	// ------------------------------------------
-
-	printf("%.2lf + %.2lf = %.2lf\n", a, b, result_add);
-	printf("%.2lf - %.2lf = %.2lf\n", a, b, result_sub);
-	printf("%.2lf * %.2lf = %.2lf\n", a, b, result_mul);
-	printf("%.2lf / %.2lf = %.2lf\n", a, b, result_div);
+	display_min_to_max(min, max);
 
 	puts("\n The End ...\n");
 	return EXIT_SUCCESS;
+}
+
+long get_user_number(const char *restrict msg)
+{
+	char input_number[8];
+	char *end_ptr;
+
+	printf("%s: ", msg);
+	scanf("%7s", input_number);
+	return strtol(input_number, &end_ptr, 10);
+}
+
+void display_min_to_max(long min, const long max)
+{
+	if (min > max) {
+		printf("invalid arguments ...");
+		return;
+	}
+	printf("current number is: %ld\n", min);
+	min += 1;
+	if (min <= max)
+		display_min_to_max(min, max);
 }
