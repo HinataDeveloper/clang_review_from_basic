@@ -1,17 +1,22 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#define MAX_SIZE (1024)
+void print_int_array(const int number_list[], const int size);
 
 int main(void)
 {
-	char message[MAX_SIZE] = "I am Zig and Rust Developer ...";
-	printf("value of message is: %s\n", message);
+	int numbers[] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 0 };
 
-	for (int i = 0; message[i] != '\0'; ++i) {
-		printf("%c ", message[i]);
-	}
-
+	print_int_array(numbers, 10);
+	
+	
 	puts("\n The End ...\n");
 	return EXIT_SUCCESS;
+}
+
+void print_int_array(const int number_list[], const int size)
+{
+	for (int i = 0; i < size; ++i) {
+		printf("%d ", number_list[i]);
+	}
 }
