@@ -1,12 +1,20 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+#define MAX_SIZE (20)
+
 int main(void)
 {
-	int number_list[10] = { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+	int number_list[MAX_SIZE];
 
-	for (int i = 0; i < 10; ++i) {
-		printf("value in current index is: %d\n", number_list[i]);
+	// initialization
+	for (int i = 0; i < MAX_SIZE; ++i) {
+		number_list[i] = (i + 1) * 10;
+	}
+
+	// print to stdout
+	for (int i = 0; i < MAX_SIZE; ++i) {
+		printf("number_list[%02d] = %3d\n", i, number_list[i]);
 	}
 
 	puts("\n The End ...\n");
