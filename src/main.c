@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-
-void print_int_array(const int number_list[], const int size);
+#include "util.h"
 
 int main(void)
 {
@@ -14,9 +13,3 @@ int main(void)
 	return EXIT_SUCCESS;
 }
 
-void print_int_array(const int number_list[], const int size)
-{
-	for (int i = 0; i < size; ++i) {
-		printf("%d ", number_list[i]);
-	}
-}
