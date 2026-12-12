@@ -1,23 +1,14 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-void display_bar(int value);
-
 int main(void)
 {
-	int number_list[10] = { 7, 3, 4, 9, 3, 12, 7, 9, 8, 2 };
+	int number_list[10] = { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
 
 	for (int i = 0; i < 10; ++i) {
-		display_bar(number_list[i]);
+		printf("value in current index is: %d\n", number_list[i]);
 	}
 
 	puts("\n The End ...\n");
 	return EXIT_SUCCESS;
-}
-
-void display_bar(int value)
-{
-	for (int i = 0; i <= value; ++i)
-		printf("*");
-	puts("");
 }
