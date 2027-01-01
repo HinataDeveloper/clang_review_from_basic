@@ -12,8 +12,8 @@
       "bin/main",
       "src/main.c"
     ],
-    "directory": "/home/hinata/WorkSpace/github/clang_review_from_basic",
-    "file": "/home/hinata/WorkSpace/github/clang_review_from_basic/src/main.c",
-    "output": "/home/hinata/WorkSpace/github/clang_review_from_basic/bin/main"
+    "directory": "/home/hinata/WorkSpace/github/clang_review_001",
+    "file": "/home/hinata/WorkSpace/github/clang_review_001/src/main.c",
+    "output": "/home/hinata/WorkSpace/github/clang_review_001/bin/main"
   }
 ]
